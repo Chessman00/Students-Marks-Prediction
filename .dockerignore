@@ -1,0 +1,12 @@
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+docs/
+figures/
+scripts/
+tests/
+Student_Marks_Prediction.ipynb

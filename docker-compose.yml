@@ -1,0 +1,7 @@
+services:
+  student-marks-app:
+    build: .
+    image: student-marks-prediction:latest
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
